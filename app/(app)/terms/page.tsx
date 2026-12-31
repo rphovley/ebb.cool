@@ -11,10 +11,10 @@ export default function TermsOfServicePage() {
     <main className="flex min-h-screen flex-col items-center p-12 bg-background">
       <div className="container max-w-4xl py-12 space-y-6">
         <h1 className="text-3xl font-bold mb-4">Terms of Use</h1>
-        <Badge variant="secondary" className="mb-6">Last updated: January 30th, 2025</Badge>
+        <Badge variant="secondary" className="mb-6">Last updated: December 31st, 2026</Badge>
 
         <p className="text-muted-foreground">
-          Welcome to Ebb, a desktop application for macOS developed by Extremely Bad Builders LLC (“we,” “our,” or “us”). By downloading, installing, or using Ebb, you agree to comply with the following Terms of Use. If you do not agree, do not use the software.
+          Welcome to Ebb, a desktop application for macOS developed by PH Labs LLC (“we,” “our,” or “us”). By downloading, installing, or using Ebb, you agree to comply with the following Terms of Use. If you do not agree, do not use the software.
         </p>
 
         <section>
@@ -52,7 +52,7 @@ export default function TermsOfServicePage() {
         <section>
           <h2 className="text-2xl font-semibold mb-3">4. Open Source</h2>
           <p>
-            Ebb's tracking engine is based on CodeClimbers, an open-source project maintained by Extremely Bad Builders LLC. This means certain aspects of the technology are publicly available and contribute to the broader developer community.
+            Ebb's tracking engine is based on CodeClimbers, an open-source project maintained by PH Labs LLC. This means certain aspects of the technology are publicly available and contribute to the broader developer community.
           </p>
         </section>
 
@@ -71,7 +71,7 @@ export default function TermsOfServicePage() {
         <section>
           <h2 className="text-2xl font-semibold mb-3">6. Limitation of Liability</h2>
           <p className="mb-3">
-            To the fullest extent permitted by law, Extremely Bad Builders LLC is not liable for any direct, indirect, incidental, special, or consequential damages resulting from your use of Ebb, including but not limited to:
+            To the fullest extent permitted by law, PH Labs LLC is not liable for any direct, indirect, incidental, special, or consequential damages resulting from your use of Ebb, including but not limited to:
           </p>
           <ul className="list-disc list-inside pl-4 space-y-1 mb-4">
             <li>Loss of data, productivity, or profits.</li>
@@ -90,7 +90,7 @@ export default function TermsOfServicePage() {
         <section>
           <h2 className="text-2xl font-semibold mb-3">8. Governing Law</h2>
           <p>
-            These Terms of Use are governed by and interpreted in accordance with the laws of [Your State/Country], without regard to conflict of law principles.
+            These Terms of Use are governed by and interpreted in accordance with the laws of the State of Utah, without regard to conflict of law principles.
           </p>
         </section>
 
@@ -100,8 +100,8 @@ export default function TermsOfServicePage() {
             For questions regarding these terms, please contact us at:
           </p>
           <ul className="list-none pl-4 space-y-1">
-            <li>📧 Email: <a href="mailto:nathan@ebb.cool" className="text-blue-500 underline hover:no-underline">nathan@ebb.cool</a></li>
-            <li>🏢 Company: Extremely Bad Builders LLC</li>
+            <li>📧 Email: <a href="mailto:paul@ebb.cool" className="text-blue-500 underline hover:no-underline">paul@ebb.cool</a></li>
+            <li>🏢 Company: PH Labs LLC</li>
           </ul>
         </section>
       </div>

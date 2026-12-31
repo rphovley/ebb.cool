@@ -11,10 +11,10 @@ export default function PrivacyPolicyPage() {
     <main className="flex min-h-screen flex-col items-center p-12 bg-background">
       <div className="container max-w-4xl py-12 space-y-6">
         <h1 className="text-3xl font-bold mb-4">Privacy Policy</h1>
-        <Badge variant="secondary" className="mb-6">Last updated: April 10th, 2025</Badge>
+        <Badge variant="secondary" className="mb-6">Last updated: December 31st, 2026</Badge>
 
         <p className="text-muted-foreground">
-          Welcome to Ebb, a product of Extremely Bad Builders LLC (“we,” “our,” or “us”). Your privacy is important to us, and we are committed to being transparent about how we handle your data.
+          Welcome to Ebb, a product of PH Labs LLC (“we,” “our,” or “us”). Your privacy is important to us, and we are committed to being transparent about how we handle your data.
         </p>
 
         <section>
@@ -99,8 +99,8 @@ export default function PrivacyPolicyPage() {
             If you have any questions or requests regarding this policy, please contact us at:
           </p>
           <ul className="list-none pl-4 space-y-1">
-            <li>📧 Email: <a href="mailto:nathan@ebb.cool" className="text-blue-500 underline hover:no-underline">nathan@ebb.cool</a></li>
-            <li>🏢 Company: Extremely Bad Builders LLC</li>
+            <li>📧 Email: <a href="mailto:paul@ebb.cool" className="text-blue-500 underline hover:no-underline">paul@ebb.cool</a></li>
+            <li>🏢 Company: PH Labs LLC</li>
           </ul>
         </section>
       </div>
