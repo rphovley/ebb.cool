@@ -42,7 +42,7 @@ export function FooterSection() {
 
       <div className="container mx-auto flex flex-col md:flex-row justify-between items-center text-xs text-muted-foreground border-t pt-8 gap-4 max-w-[1140px]">
          <p>
-           © {new Date().getFullYear()} Extremely Bad Builders LLC. All rights reserved.
+           © {new Date().getFullYear()} PH Labs LLC. All rights reserved.
          </p>
          <Link href="https://codeclimbers.io" className="group" target="_blank">
            <div className="rounded-lg border border-border bg-card text-xs text-muted-foreground transition-all ease-in hover:cursor-pointer hover:bg-muted">
